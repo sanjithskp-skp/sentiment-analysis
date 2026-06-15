@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+data/IMDB Dataset.csv
+.ipynb_checkpoints/
+.DS_Store
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python environment
+.env
+
+# Model files (optional - ignore if very large)
+# *.pkl
+# *.joblib
+
+# Data files (optional - uncomment if datasets are large)
+# data/*.csv
+
+# Logs
+*.log
